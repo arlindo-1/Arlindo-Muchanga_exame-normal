@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos | TechMoz</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecalho">
+        <h1>TechMoz</h1>
+        <p>A tua loja de produtos informáticos</p>
+
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre nós</a></li>
+                <li><a href="servicos.html" aria-current="page">Produtos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="secao">
+            <h2>Catálogo de produtos</h2>
+            <p>Pesquisa e escolhe os produtos pretendidos.</p>
+
+            <div class="filtros">
+                <div>
+                    <label for="pesquisa">Pesquisar produto</label>
+                    <input
+                        type="search"
+                        id="pesquisa"
+                        placeholder="Ex.: computador">
+                </div>
+
+                <div>
+                    <label for="categoria">Filtrar por categoria</label>
+                    <select id="categoria">
+                        <option value="todos">Todas as categorias</option>
+                        <option value="computadores">Computadores</option>
+                        <option value="acessorios">Acessórios</option>
+                    </select>
+                </div>
+            </div>
+
+            <p id="resultado-pesquisa" aria-live="polite">
+                Todos os produtos estão disponíveis para consulta.
+            </p>
+
+            <div class="grelha-produtos">
+
+                <article class="cartao produto"
+                         data-nome="Computador portátil"
+                         data-categoria="computadores">
+                    <h3>Computador portátil</h3>
+                    <p>Equipamento para estudo e trabalho.</p>
+                    <p class="preco">45 000 MT</p>
+                    <button class="botao adicionar"
+                            type="button"
+                            data-nome="Computador portátil"
+                            data-preco="45000">
+                        Adicionar ao carrinho
+                    </button>
+                </article>
+
+                <article class="cartao produto"
+                         data-nome="Rato USB"
+                         data-categoria="acessorios">
+                    <h3>Rato USB</h3>
+                    <p>Acessório para controlar o computador.</p>
+                    <p class="preco">500 MT</p>
+                    <button class="botao adicionar"
+                            type="button"
+                            data-nome="Rato USB"
+                            data-preco="500">
+                        Adicionar ao carrinho
+                    </button>
+                </article>
+
+                <article class="cartao produto"
+                         data-nome="Teclado USB"
+                         data-categoria="acessorios">
+                    <h3>Teclado USB</h3>
+                    <p>Teclado para escrever e trabalhar.</p>
+                    <p class="preco">1 200 MT</p>
+                    <button class="botao adicionar"
+                            type="button"
+                            data-nome="Teclado USB"
+                            data-preco="1200">
+                        Adicionar ao carrinho
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="secao carrinho">
+            <h2>O meu carrinho</h2>
+
+            <p>Quantidade de produtos: <strong id="quantidade">0</strong></p>
+            <ul id="lista-carrinho">
+                <li>O carrinho está vazio.</li>
+            </ul>
+
+            <p>Total: <strong id="total">0 MT</strong></p>
+
+            <button class="botao botao-secundario"
+                    type="button"
+                    id="limpar-carrinho">
+                Limpar carrinho
+            </button>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 TechMoz. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
