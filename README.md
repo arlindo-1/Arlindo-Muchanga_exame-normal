@@ -33,20 +33,36 @@ O projeto foi desenvolvido utilizando HTML5, CSS3 e JavaScript, sem recurso a fr
 loja_informatica/
 │
 ├── index.html
+
 ├── sobre.html
+
 ├── servicos.html
+
 ├── contacto.html
+
 ├── README.md
+
 │
+
 ├── css/
+
 │   └── estilo.css
+
+
 │
 ├── js/
+
 │   └── script.js
+
 │
+
 └── imagens/
+
+
     ├── computador.jpg
+    
     ├── rato.jpg
+    
     └── teclado.jpg
 
 5. Descrição das Páginas
